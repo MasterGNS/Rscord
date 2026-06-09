@@ -1,0 +1,284 @@
+.memberManagement {
+  background: #2a2a2a;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 12px 0;
+  max-height: 600px;
+  overflow-y: auto;
+  color: #e0e0e0;
+}
+
+.openButton {
+  background: #4a5568;
+  border: 1px solid #5a6578;
+  color: #e0e0e0;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.openButton:hover {
+  background: #5a6578;
+  border-color: #6a7588;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #3a3a3a;
+  padding-bottom: 12px;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  color: #a0a0a0;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+  transition: color 0.2s;
+}
+
+.closeButton:hover {
+  color: #e0e0e0;
+}
+
+.error {
+  background: #c53030;
+  color: #fff;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.loading {
+  text-align: center;
+  padding: 32px;
+  color: #a0a0a0;
+  font-size: 14px;
+}
+
+.memberList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.memberItem {
+  background: #3a3a3a;
+  border: 1px solid #4a4a4a;
+  border-radius: 6px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: background 0.2s;
+}
+
+.memberItem:hover {
+  background: #404040;
+  border-color: #5a5a5a;
+}
+
+.memberInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  flex-shrink: 0;
+  color: white;
+  font-size: 16px;
+}
+
+.userDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.username {
+  font-weight: 500;
+  color: #e0e0e0;
+  font-size: 14px;
+  word-break: break-word;
+}
+
+.badge {
+  color: #74c0fc;
+  font-size: 12px;
+  margin-left: 4px;
+}
+
+.email {
+  font-size: 12px;
+  color: #808080;
+  word-break: break-word;
+}
+
+.roleBadge {
+  margin: 0 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.editButton,
+.removeButton {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.editButton {
+  background: #4299e1;
+  color: white;
+}
+
+.editButton:hover {
+  background: #3182ce;
+}
+
+.removeButton {
+  background: #e53e3e;
+  color: white;
+}
+
+.removeButton:hover {
+  background: #c53030;
+}
+
+.editPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  background: #404040;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.roleSelect {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #5a5a5a;
+  background: #3a3a3a;
+  color: #e0e0e0;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.roleSelect:focus {
+  outline: none;
+  border-color: #4299e1;
+  box-shadow: 0 0 0 2px rgba(66, 153, 225, 0.2);
+}
+
+.permissionsPanel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.permissionsPanel label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #e0e0e0;
+}
+
+.permissionsPanel input[type="checkbox"] {
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+}
+
+.editButtons {
+  display: flex;
+  gap: 8px;
+}
+
+.saveButton,
+.cancelButton {
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.saveButton {
+  background: #48bb78;
+  color: white;
+}
+
+.saveButton:hover {
+  background: #38a169;
+}
+
+.cancelButton {
+  background: #5a5a5a;
+  color: #e0e0e0;
+}
+
+.cancelButton:hover {
+  background: #6a6a6a;
+}
+
+@media (max-width: 768px) {
+  .memberItem {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .roleBadge {
+    margin: 8px 0;
+    width: 100%;
+  }
+
+  .actions,
+  .editPanel {
+    width: 100%;
+  }
+
+  .permissionsPanel {
+    grid-template-columns: 1fr;
+  }
+}

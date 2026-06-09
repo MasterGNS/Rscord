@@ -1,0 +1,321 @@
+.channelManager {
+  padding: 12px 0;
+}
+
+.sectionGroup {
+  margin-bottom: 20px;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #949ba4;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.addBtn {
+  background: none;
+  border: none;
+  color: #949ba4;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: all 0.2s;
+
+  &:hover {
+    background-color: rgba(79, 84, 92, 0.4);
+    color: #dcddde;
+  }
+}
+
+.channelItemWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.channelItem {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #b5bac1;
+  user-select: none;
+
+  &:hover {
+    background-color: rgba(79, 84, 92, 0.4);
+    color: #dbdee1;
+  }
+
+  &.active {
+    background-color: #5865f2;
+    color: #ffffff;
+  }
+}
+
+.channelIcon {
+  font-size: 16px;
+  width: 24px;
+  text-align: center;
+}
+
+.channelInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.channelName {
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.channelDesc {
+  font-size: 12px;
+  color: #949ba4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.channelActions {
+  display: flex;
+  gap: 4px;
+  margin-left: 8px;
+}
+
+.iconBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 4px;
+  border-radius: 3px;
+  transition: all 0.2s;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+}
+
+.editForm {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 12px;
+  background-color: rgba(79, 84, 92, 0.3);
+  border-radius: 4px;
+
+  input {
+    padding: 6px 8px;
+    background-color: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+    color: #ffffff;
+    font-size: 13px;
+
+    &:focus {
+      outline: none;
+      border-color: #5865f2;
+      background-color: rgba(0, 0, 0, 0.3);
+    }
+
+    &::placeholder {
+      color: #949ba4;
+    }
+  }
+}
+
+.editActions {
+  display: flex;
+  gap: 6px;
+
+  button {
+    flex: 1;
+    padding: 6px 12px;
+    font-size: 13px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s;
+
+    &:first-child {
+      background-color: #5865f2;
+      color: #ffffff;
+
+      &:hover:not(:disabled) {
+        background-color: #4752c4;
+      }
+
+      &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+    }
+
+    &:last-child {
+      background-color: rgba(79, 84, 92, 0.5);
+      color: #b5bac1;
+
+      &:hover {
+        background-color: rgba(79, 84, 92, 0.7);
+      }
+    }
+  }
+}
+
+.createForm {
+  padding: 12px;
+  margin: 12px 0;
+  background-color: rgba(79, 84, 92, 0.2);
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.formGroup {
+  margin-bottom: 12px;
+
+  &:last-of-type {
+    margin-bottom: 0;
+  }
+
+  label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #949ba4;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  input,
+  select {
+    width: 100%;
+    padding: 8px 12px;
+    background-color: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+    color: #ffffff;
+    font-size: 13px;
+
+    &:focus {
+      outline: none;
+      border-color: #5865f2;
+      background-color: rgba(0, 0, 0, 0.3);
+    }
+
+    &::placeholder {
+      color: #949ba4;
+    }
+  }
+
+  select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23b5bac1' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    padding-right: 28px;
+  }
+}
+
+.formActions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+
+  button {
+    flex: 1;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+
+    &:first-child {
+      background-color: #5865f2;
+      color: #ffffff;
+
+      &:hover:not(:disabled) {
+        background-color: #4752c4;
+      }
+
+      &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+    }
+
+    &:last-child {
+      background-color: rgba(79, 84, 92, 0.5);
+      color: #b5bac1;
+
+      &:hover {
+        background-color: rgba(79, 84, 92, 0.7);
+      }
+    }
+  }
+}
+
+.emptyState {
+  padding: 16px 12px;
+  text-align: center;
+  color: #949ba4;
+  font-size: 13px;
+}
+
+.emptyActions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.createChannelBtn {
+  padding: 8px 12px;
+  background-color: rgba(88, 101, 242, 0.2);
+  border: 1px solid #5865f2;
+  color: #5865f2;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover {
+    background-color: rgba(88, 101, 242, 0.3);
+    border-color: #4752c4;
+    color: #ffffff;
+  }
+}

@@ -1,0 +1,149 @@
+.messageContainer {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 12px;
+  transition: background 0.2s;
+  position: relative;
+}
+
+.messageContainer:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.messageAvatar {
+  min-width: 40px;
+  min-height: 40px;
+  border-radius: 50%;
+  background: #5865f2;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.messageBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.messageHeader {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  margin-bottom: 0.25rem;
+}
+
+.messageAuthor {
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.messageTime {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.messageText {
+  color: var(--color-text-primary);
+  word-wrap: break-word;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.reactions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+
+.reaction {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 0.2rem 0.6rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.reaction:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.actions {
+  position: absolute;
+  right: 0.75rem;
+  top: 0.5rem;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  background: rgba(32, 34, 37, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 0.4rem;
+  z-index: 10;
+}
+
+.emojiPicker {
+  display: flex;
+  gap: 0.3rem;
+}
+
+.emojiBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  padding: 0.2rem;
+  transition: transform 0.2s;
+}
+
+.emojiBtn:hover {
+  transform: scale(1.2);
+}
+
+.actionBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0.2rem 0.4rem;
+}
+
+.editForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.editForm input {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--color-text-primary);
+  padding: 0.6rem;
+  border-radius: 8px;
+}
+
+.editActions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.editActions button {
+  padding: 0.4rem 0.8rem;
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.editActions button:last-child {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--color-text-primary);
+}

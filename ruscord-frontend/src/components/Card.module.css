@@ -1,0 +1,32 @@
+.card {
+  background: var(--color-bg-secondary);
+  border-radius: 12px;
+  padding: 1rem;
+  transition: all 0.2s;
+}
+
+.card.default {
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.card.outlined {
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.card.elevated {
+  background: var(--color-bg-secondary);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card.interactive:hover {
+  cursor: pointer;
+  background: var(--color-bg-primary);
+  border-color: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+}
+
+.card.interactive.elevated:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}

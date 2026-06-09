@@ -1,0 +1,45 @@
+.divider {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.divider.horizontal {
+  height: 1px;
+  width: 100%;
+}
+
+.divider.vertical {
+  width: 1px;
+  height: 100%;
+}
+
+.divider.xs {
+  margin: 0.25rem 0;
+}
+
+.divider.sm {
+  margin: 0.5rem 0;
+}
+
+.divider.md {
+  margin: 1rem 0;
+}
+
+.divider.lg {
+  margin: 1.5rem 0;
+}
+
+.divider.vertical.xs {
+  margin: 0 0.25rem;
+}
+
+.divider.vertical.sm {
+  margin: 0 0.5rem;
+}
+
+.divider.vertical.md {
+  margin: 0 1rem;
+}
+
+.divider.vertical.lg {
+  margin: 0 1.5rem;
+}

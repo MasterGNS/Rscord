@@ -1,0 +1,224 @@
+.voiceRoom {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.activeVoiceRoom {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.participantsList {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: var(--color-text-primary);
+}
+
+.participants {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.participant {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  align-items: center;
+  transition: all 0.2s;
+}
+
+.participant.speaking {
+  background: rgba(67, 181, 129, 0.15);
+  border-color: rgba(67, 181, 129, 0.3);
+  box-shadow: 0 0 12px rgba(67, 181, 129, 0.2);
+}
+
+.participantAvatarWrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.participantAvatar {
+  min-width: 36px;
+  min-height: 36px;
+  border-radius: 50%;
+  background: #5865f2;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.speakingIndicator {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 14px;
+  height: 14px;
+  background-color: #43b581;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 2px rgba(45, 48, 71, 0.95);
+}
+
+.speakingDot {
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  animation: pulse-dot 1s infinite;
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    transform: scale(0.5);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.participantInfo {
+  flex: 1;
+}
+
+.participantName {
+  font-weight: 600;
+  color: var(--color-text-primary);
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.speakingBadge {
+  font-size: 0.8rem;
+  animation: pulse-badge 1s infinite;
+}
+
+@keyframes pulse-badge {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.participantStatus {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.empty {
+  text-align: center;
+  color: var(--color-text-muted);
+  padding: 1rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+}
+
+.controlBtn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: all 0.2s;
+}
+
+.controlBtn:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.controlBtn.active {
+  background: #43b581;
+  border-color: #43b581;
+}
+
+.leaveBtn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #f04747;
+  border: 1px solid #f04747;
+  color: white;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: background 0.2s;
+}
+
+.leaveBtn:hover {
+  background: #d63838;
+}
+
+.voicePrompt {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.promptContent {
+  text-align: center;
+}
+
+.promptIcon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.promptContent h3 {
+  margin-bottom: 0.5rem;
+}
+
+.promptContent p {
+  color: var(--color-text-muted);
+  margin-bottom: 1rem;
+}
+
+.joinBtn {
+  padding: 0.8rem 1.5rem;
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.joinBtn:hover {
+  background: var(--color-primary-dark);
+}
